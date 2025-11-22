@@ -37,3 +37,20 @@ Build a full Jira clone with auth, teams, analytics, dark mode, and AI assistant
 The tracker should display issues in a sortable list showing title, status, and creation date. Users can add new issues with a title and optional description, and change status via a dropdown or button click. No authentication, no complex workflows, no analytics—just the core loop of "see issues, add issues, update issues" that forms the foundation of any task management system.
 ```
 
+
+# Module 1
+
+## Anti Pattern Prompt:
+
+```markdown
+Hey AI, build me an issue tracker app in React with everything we’ll ever need.
+```
+
+## Prompt:
+
+```markdown
+Write a short README for a simple Issue Tracker with requirements, tech stack, and up to 5 milestones. Keep it minimal and local-only.
+```
+
+
+
